@@ -40,33 +40,6 @@ Since this is AI-generated code, transparency is key:
 4. Select the target platform (e.g., `x64`).
 5. Press **F5** to build and launch!
 
-## File Structure
-
-```
-Soundeck/
-├── .github/                   # GitHub Actions workflows for automated releases
-├── .gitignore                 # Standard Visual Studio gitignore
-├── README.md                  # Project documentation
-└── src/
-    ├── Soundeck.csproj        # The WinUI 3 project file
-    ├── app.manifest           # Windows application manifest (permissions, DPI)
-    ├── icon.ico               # Application icon
-    ├── AppCore.cs             # Native entry point for WinUI 3
-    ├── App.xaml(.cs)          # Application lifecycle and service registration
-    ├── Controls/
-    │   └── WrapPanel.cs       # Custom UI layout controls
-    ├── Resources/
-    │   ├── Colors.xaml        # Theme color dictionaries
-    │   └── Styles.xaml        # Global UI styling and templates
-    ├── Models/
-    │   └── Models.cs          # Core metadata, settings, sound entities
-    ├── Services/
-    │   ├── Services.cs        # Centralized services (AudioEngine, Downloads, yt-dlp...)
-    │   └── I18n.cs            # Localization strings (FR/EN)
-    └── Views/
-        └── Views.cs           # Main UI, navigation, and playback bar overlay
-```
-
 ## Cache & Application Data Locations
 
 Soundeck stores its configuration and downloaded assets inside your Windows user local directory.
